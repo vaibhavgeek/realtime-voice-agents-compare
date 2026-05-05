@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Agents</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            min-height: 100vh;
+            background: #1a1a2e;
+            color: #eee;
+            padding: 3rem 1rem;
+        }
+        h1 { text-align: center; margin-bottom: 2rem; font-weight: 300; font-size: 1.8rem; }
+        .grid {
+            max-width: 700px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+        a.card {
+            display: block;
+            padding: 1.5rem;
+            background: #16213e;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #eee;
+            border: 1px solid #0f3460;
+            transition: all 0.2s;
+        }
+        a.card:hover { background: #1a2a4e; border-color: #e94560; }
+        .card h2 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+        .card p { font-size: 0.85rem; color: #888; }
+    </style>
+</head>
+<body>
+    <h1>Voice Agents</h1>
+    <div class="grid">
+        <a class="card" href="/static/agent.html?bot=sarvam_gemini">
+            <h2>Sarvam + Gemini Flash</h2>
+            <p>Sarvam STT/TTS with Gemini 2.0 Flash LLM</p>
+        </a>
+        <a class="card" href="/static/agent.html?bot=gemini_live">
+            <h2>Gemini Live</h2>
+            <p>Gemini native audio — direct speech-to-speech</p>
+        </a>
+        <a class="card" href="/static/agent.html?bot=openai_realtime">
+            <h2>ChatGPT Realtime</h2>
+            <p>OpenAI Realtime API — direct speech-to-speech</p>
+        </a>
+        <a class="card" href="/static/agent.html?bot=sarvam_gpt">
+            <h2>Sarvam + GPT-4o</h2>
+            <p>Sarvam STT/TTS with GPT-4o LLM</p>
+        </a>
+    </div>
+</body>
+</html>
